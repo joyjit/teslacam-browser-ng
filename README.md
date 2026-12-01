@@ -5,10 +5,17 @@
 Watch your Tesla dashcam and Sentry clips with every camera in sync and every
 event in one list. Works on a computer, a home server or a phone.
 
+Built on [TeslaCam Browser](https://github.com/BobStrogg/teslacam-browser) by
+Chris Cavanagh. Thanks to that project for the start, and to
+[TeslaUSB](https://github.com/marcone/teslausb), whose clip archive the
+TeslaUSB mode is made for.
+
 **[Try the live demo](https://joyjit.github.io/teslacam-browser-ng/)**. It has
 two modes, switched in the top bar:
 
-- **Sample archive:** a self-contained demo with sample videos.
+- **Sample archive:** a self-contained demo with sample videos, set up the
+  way [TeslaUSB](https://github.com/marcone/teslausb) stores and uploads
+  clips. Notes, Keep stars and deletions are saved only in your browser.
 - **My USB stick:** open your own `TeslaCam` folder or USB stick. Your videos
   play right in your browser. Nothing is uploaded, even if the browser's
   prompt says "upload".
@@ -84,10 +91,14 @@ clips.example.com {
 If the login sends the user's name in a `Remote-User` header (Authelia
 does), notes and deletions record who made them.
 
-## Changes from the original
+## Credits and changes from the original
 
 This started as a fork of [TeslaCam Browser](https://github.com/BobStrogg/teslacam-browser)
-by Chris Cavanagh. The main changes:
+by Chris Cavanagh, which did the hard first work of reading and playing the
+car's clip folders. TeslaUSB mode is made for archives kept by
+[TeslaUSB](https://github.com/marcone/teslausb), the project that turns a
+Raspberry Pi into the car's USB drive and copies clips home over Wi-Fi.
+The main changes here:
 
 - A new page: the event list, the car layout, one player bar with the event
   marked, and a phone layout.
