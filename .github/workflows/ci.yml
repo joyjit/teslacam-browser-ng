@@ -2,7 +2,7 @@
 # the tests run inside throwaway containers on it.
 #
 #   checks      unit tests; makes the fake clips and the demo site the
-#               other jobs use (node:22-bookworm-slim, like the image)
+#               other jobs use (node:22.24.0-bookworm-slim, like the image)
 #   source      server started from source: safety checks and browser
 #               tests, plus the demo site (Playwright container)
 #   docker      the same checks and browser tests against the Docker image
@@ -41,7 +41,7 @@ jobs:
   checks:
     name: Unit tests and test clips
     runs-on: ubuntu-latest
-    container: node:22-bookworm-slim
+    container: node:22.24.0-bookworm-slim
     outputs:
       playwright: ${{ steps.versions.outputs.playwright }}
     steps:
